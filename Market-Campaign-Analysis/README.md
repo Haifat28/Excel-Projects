@@ -21,7 +21,7 @@ This project focuses on analyzing marketing campaign data using Microsoft Excel 
 - Present findings through visual reports and dashboards.
 
 ## Files Included
-- `Market Campaign.xlsx` – Excel analysis and dashboard.
+- `Market_Campaign.xlsx` – Excel analysis and dashboard.
 - `market-campaign.png` – Dashboard screenshot.
 
 ## Skills Demonstrated
