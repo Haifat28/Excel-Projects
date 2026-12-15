@@ -12,7 +12,7 @@ This project focuses on analyzing HR data using Microsoft Excel to explore emplo
 - Interactive Dashboard
 
 ## Dashboard Preview
-hr dataest.png
+![HR Dashboard](hr dataest.png)
 
 ## Key Objectives
 - Analyze employee-related data.
