@@ -12,7 +12,7 @@ This project focuses on analyzing marketing campaign data using Microsoft Excel 
 - Data Visualization
 
 ## Dashboard Preview
-![Marketing Campaign Dashboard](market-campaign.png)
+![Marketing Campaign Dashboard](Market-Compaign.png)
 
 ## Key Objectives
 - Analyze marketing campaign performance.
