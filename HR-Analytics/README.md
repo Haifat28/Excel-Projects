@@ -1,18 +1,28 @@
 # HR Analytics Using Microsoft Excel
 
 ## Project Overview
-An HR data analysis project using Microsoft Excel to explore employee-related data and generate meaningful insights.
+This project focuses on analyzing HR data using Microsoft Excel to explore employee information, identify workforce trends and generate meaningful business insights.
 
-## Tools
+## Tools & Techniques
 - Microsoft Excel
-- Data Analysis
+- Data Cleaning
+- Pivot Tables
+- Excel Charts
 - Data Visualization
-- Excel Charts and Pivot Tables
+- Interactive Dashboard
+
+## Dashboard Preview
+![HR Dashboard](hr-dashboard.png)
+
+## Key Objectives
+- Analyze employee-related data.
+- Explore workforce trends and patterns.
+- Identify meaningful HR insights.
+- Present findings through visual dashboards.
 
 ## Files Included
-- HR Dataset.xlsx – Excel project workbook.
+- `HR Dataset.xlsx` – Excel analysis and dashboard.
+- `hr-dashboard.png` – Dashboard screenshot.
 
-## Objectives
-- Explore employee data.
-- Analyze HR-related trends.
-- Present findings through visualizations.
+## Skills Demonstrated
+Data Analysis | Data Visualization | Excel Reporting | HR Analytics | Business Insights
